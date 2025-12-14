@@ -1,0 +1,13 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-net src/main.ts"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["deno.ns", "dom", "dom.iterable", "esnext"]
+  },
+  "nodeModulesDir": "auto",
+  "imports": {
+    "hono": "npm:hono@4.10.6"
+  }
+}
